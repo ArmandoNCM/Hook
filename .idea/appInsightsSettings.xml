@@ -22,10 +22,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.improcar.hook" />
+                  <option name="mobileSdkAppId" value="1:786034497839:android:0de4ef9cf82ff4d0bf29da" />
+                  <option name="projectId" value="hook-8b05e" />
+                  <option name="projectNumber" value="786034497839" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
