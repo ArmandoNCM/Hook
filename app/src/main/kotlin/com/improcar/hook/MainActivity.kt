@@ -14,6 +14,11 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.improcar.hook.ui.theme.HookTheme
 
 class MainActivity : ComponentActivity() {
+
+    companion object {
+        const val TAG = "MainActivity"
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()

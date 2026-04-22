@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "786034497839-pp50ae2vine5cd9upuk59vc7noivnr32.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.improcar.hook",
+            "certificate_hash": "7d1be484fc7306b1b2f7f87b7fdb0a82e7a60bb8"
+          }
+        },
+        {
           "client_id": "786034497839-ufcbte5hopiq3t4ea6ljtp0nud37htse.apps.googleusercontent.com",
           "client_type": 3
         }
