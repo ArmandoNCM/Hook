@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "786034497839",
+    "project_id": "hook-8b05e",
+    "storage_bucket": "hook-8b05e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786034497839:android:0de4ef9cf82ff4d0bf29da",
+        "android_client_info": {
+          "package_name": "com.improcar.hook"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786034497839-ufcbte5hopiq3t4ea6ljtp0nud37htse.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCua0EKy6ZAl8x58J6zYA9tWkzhPUuIdRU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786034497839-ufcbte5hopiq3t4ea6ljtp0nud37htse.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
