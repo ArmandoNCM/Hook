@@ -24,6 +24,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Hook"
-include("app")
-include("data")
+include(":app")
+include(":data")
 includeBuild("domain")

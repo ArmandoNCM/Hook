@@ -1,16 +1,72 @@
-*.iml
-.gradle
-.kotlin/
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated build files and folders
+build/
+*/build/
+out/
+gen/
+bin/
+
+# Gradle files
+.gradle/
+/build/
+
+# Local configuration file (contains local Android SDK path and secrets)
 local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/artifacts
+.idea/modules.xml
+.idea/codeStyles/
+
+# Kotlin build files
+.kotlin/
+
+# Android Studio captures folder (memory/CPU profiling)
+captures/
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# External native build folder generated in Android Studio (NDK)
+.externalNativeBuild/
+.cxx/
+
+# Google Services (Firebase, Google Cloud APIs - keep this secure)
+google-services.json
+
+# Keystore files (do not commit release keys)
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Log Files
+*.log
+*.hprof
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
